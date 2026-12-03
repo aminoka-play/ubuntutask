@@ -1,0 +1,33 @@
+server {
+
+listen 80;
+
+listen [::]:80;
+
+server_name quiz.lab www.quiz.lab;
+
+root /var/www/quiz;
+
+index index.html;
+
+error_page 404 /404.html;
+
+location = /404.html {
+
+internal;
+
+}
+
+location ~ /\. {
+
+deny all;
+
+}
+
+location / {
+
+try_files $uri $uri/ =404;
+
+}
+
+}
