@@ -1,6 +1,7 @@
 Quiz Lab
 
 About the project
+
 This is my Linux server administration project. I used Ubuntu and Nginx to run a quiz website.
 The main task was to set up the server, connect the domain and make the website work.
 
